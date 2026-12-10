@@ -1,0 +1,6 @@
+{
+  "name": "QUADS Network Operations Center",
+  "description": "Quantum-Aware Unified Autonomous Defense & Self-Healing Network. Real-time predictive telemetry, ML-based proactive self-healing, and SDN diamond-topology orchestration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

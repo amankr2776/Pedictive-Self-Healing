@@ -1,0 +1,63 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Calibri", "Segoe UI", "Roboto", "Helvetica Neue", sans-serif;
+  --font-mono: "Consolas", "Courier New", monospace;
+  
+  --color-quads-bg-primary: #0a0e17;
+  --color-quads-bg-secondary: #111827;
+  --color-quads-bg-tertiary: #1a2234;
+  --color-quads-bg-elevated: #1e293b;
+  
+  --color-quads-accent-cyan: #00d4ff;
+  --color-quads-accent-purple: #7c3aed;
+  
+  --color-quads-status-normal: #10b981;
+  --color-quads-status-degraded: #f59e0b;
+  --color-quads-status-congested: #f97316;
+  --color-quads-status-failed: #ef4444;
+  --color-quads-status-recovering: #3b82f6;
+}
+
+@layer base {
+  body {
+    font-family: var(--font-sans);
+    font-size: 14px;
+    line-height: 1.5;
+    background-color: var(--color-quads-bg-primary);
+    color: #f8fafc;
+    overflow-x: hidden;
+  }
+}
+
+/* Custom glow classes */
+.glow-cyan {
+  box-shadow: 0 0 15px rgba(0, 212, 255, 0.2);
+}
+
+.glow-purple {
+  box-shadow: 0 0 15px rgba(124, 58, 237, 0.2);
+}
+
+.glow-text-cyan {
+  text-shadow: 0 0 8px rgba(0, 212, 255, 0.4);
+}
+
+/* Scrollbar customizations */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0a0e17;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #1e293b;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #00d4ff;
+}
